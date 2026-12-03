@@ -1,6 +1,6 @@
 # Venkatesh Narasimhan
 
-**Project Research Scientist II · Microbial Genomics · Explainable Machine Learning**
+**Research Scientist II · Microbial Genomics · Explainable Machine Learning**
 
 Department of Clinical Microbiology, Christian Medical College, Vellore, India
 
@@ -30,7 +30,7 @@ Analysed phylogroup distribution and antimicrobial resistance gene profiles acro
 
 ### Protein sequence representations & motif discovery
 
-During my master's thesis at SASTRA University, developed Python tools to map protein sequences to **300+ simplified amino acid representations** and identify recurring sequence and structural patterns in potassium ion channel and class A GPCR families.
+During my master's thesis at SASTRA University (India), developed Python tools to map protein sequences to **300+ simplified amino acid representations** and identify recurring sequence and structural patterns in potassium ion channel and class A GPCR families.
 
 ## Selected publications
 
